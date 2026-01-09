@@ -1,0 +1,1 @@
+export const La_maldicion_del_traspaso = [];

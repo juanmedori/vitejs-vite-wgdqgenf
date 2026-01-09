@@ -1,0 +1,32 @@
+/* Animaciones para el motor El Ojo Illuminati */
+@keyframes marquee-intel {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-marquee-intel {
+  animation: marquee-intel 3s linear infinite;
+}
+
+/* Efecto de brillo para reportes críticos o Breaking Intel */
+.glow-red {
+  box-shadow: 0 0 15px rgba(220, 38, 38, 0.4);
+}
+
+/* Scrollbar personalizado para la lista de noticias de inteligencia */
+.intel-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.intel-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.intel-scroll::-webkit-scrollbar-thumb {
+  background: rgba(220, 38, 38, 0.3);
+  border-radius: 10px;
+}
+
+.intel-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(220, 38, 38, 0.5);
+}

@@ -1,0 +1,1 @@
+export const Falso_profeta = [];

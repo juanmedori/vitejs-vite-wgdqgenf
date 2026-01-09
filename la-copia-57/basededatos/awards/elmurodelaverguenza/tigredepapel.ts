@@ -1,0 +1,1 @@
+export const Tigre_de_papel = [];
